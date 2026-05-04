@@ -1,0 +1,914 @@
+PreyCardPanel < FlatPanel
+  image-source: /images/ui/1pixel_down_frame
+  image-border: 5
+  background-color: #101821
+  padding: 6
+
+PreyInsetPanel < FlatPanel
+  image-source: /images/ui/backdrop-dark-grey
+  image-border: 5
+  background-color: #0d141b
+  padding: 6
+
+PreyActionPanel < FlatPanel
+  image-source: /images/ui/1pixel_down_frame
+  image-border: 5
+  background-color: #152736
+  padding: 4
+
+PreyMetricPanel < FlatPanel
+  image-source: /images/ui/1pixel_down_frame
+  image-border: 5
+  background-color: #172635
+  padding: 5 6 5 6
+
+LockedPreyPanel < Panel
+  size: 204 326
+
+  NoCreaturePanel
+    id: noCreature
+    anchors.top: parent.top
+    anchors.left: parent.left
+
+  UIButton
+    id: perm
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 68
+    image-source: /images/ui/1pixel_down_frame
+    image-border: 5
+    background-color: #1b3347
+    margin-top: 8
+    @onClick: modules.game_mainpanel.toggleStore()
+
+    UIWidget
+      id: shopPermButton
+      anchors.horizontalCenter: parent.horizontalCenter
+      anchors.verticalCenter: parent.verticalCenter
+      image-source: /images/game/prey/prey_perm_test
+      size: 204 67
+      image-clip: 0 0 204 67
+      image-smooth: false
+      @onClick: modules.game_mainpanel.toggleStore()
+      @onHoverChange: modules.game_prey.onHover(self)
+
+      $pressed:
+        image-clip: 0 67 204 67
+
+  UIButton
+    id: temp
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 68
+    image-source: /images/ui/1pixel_down_frame
+    image-border: 5
+    background-color: #1b3347
+    margin-top: 7
+    @onClick: modules.game_mainpanel.toggleStore()
+
+    UIWidget
+      id: shopTempButton
+      anchors.horizontalCenter: parent.horizontalCenter
+      anchors.verticalCenter: parent.verticalCenter
+      image-source: /images/game/prey/prey_temp_test
+      size: 204 67
+      image-clip: 0 0 204 67
+      image-smooth: false
+      @onClick: modules.game_mainpanel.toggleStore()
+      @onHoverChange: modules.game_prey.onHover(self)
+
+      $pressed:
+        image-clip: 0 67 204 67
+
+Star < UIWidget
+  size: 9 10
+  image-source: /images/game/prey/prey_star
+
+NoStar < UIWidget
+  size: 9 10
+  image-source: /images/game/prey/prey_nostar
+
+NoCreaturePanel < Panel
+  size: 204 156
+
+  PreyCardPanel
+    size: 128 128
+    anchors.top: parent.top
+    anchors.left: parent.left
+    padding: 8
+
+    UIWidget
+      phantom: true
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.horizontalCenter: parent.horizontalCenter
+      image-source: /images/game/prey/prey_biginactive
+      image-smooth: false
+
+  PreyCardPanel
+    id: bonus
+    anchors.top: parent.top
+    anchors.left: prev.right
+    margin-left: 8
+    anchors.bottom: prev.bottom
+    anchors.right: parent.right
+    padding-top: 8
+
+    UIWidget
+      id: noBonusIcon
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      image-source: /images/game/prey/prey_bignobonus
+      margin-top: 2
+      image-smooth: false
+      @onHoverChange: modules.game_prey.onHover(self)
+
+    HorizontalSeparator
+      anchors.top: prev.bottom
+      margin-top: 2
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 10
+      margin-right: 10
+
+    Panel
+      id: grade
+      anchors.top: prev.bottom
+      margin-top: 5
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      padding-left: 3
+      padding-top: 2
+      layout:
+        type: grid
+        cell-size: 9 10
+        cell-spacing: 3
+        num-columns: 5
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+      NoStar
+        id: noBonusIcon
+        @onHoverChange: modules.game_prey.onHover(self)
+
+  PreyMetricPanel
+    anchors.top: prev.bottom
+    margin-top: 8
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 24
+    id: noBonusIcon
+    @onHoverChange: modules.game_prey.onHover(self)
+
+ActivePreyPanel < Panel
+  size: 204 326
+
+  CreatureAndBonus
+    id: creatureAndBonus
+    anchors.left: parent.left
+    anchors.top: parent.top
+
+  BonusReroll
+    id: choose
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 10
+
+  SelectPreyCreature
+    id: select
+    anchors.verticalCenter: prev.verticalCenter
+    anchors.right: prev.left
+    margin-right: 4
+
+  RerollButton
+    id: reroll
+    anchors.verticalCenter: prev.verticalCenter
+    anchors.right: prev.left
+    margin-right: 4
+
+  PreyInsetPanel
+    id: autoReroll
+    size: 168 24
+    anchors.top: prev.bottom
+    margin-top: 8
+    anchors.left: parent.left
+
+    CheckBox
+      id: autoRerollCheck
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.left: parent.left
+      anchors.right: parent.right
+      size: 160 16
+      font: verdana-11px-monochrome
+      text: Automatic Bonus Rer...
+      margin-left: 4
+      color: #dfe9f1
+      text-offset: 20 0
+
+  CardLabel
+    id: autoRerollPrice
+    anchors.top: prev.top
+    anchors.left: prev.right
+    margin-left: 4
+    anchors.bottom: prev.bottom
+    anchors.right: parent.right
+
+  PreyInsetPanel
+    id: lockPrey
+    size: 168 24
+    anchors.top: prev.bottom
+    margin-top: 6
+    anchors.left: parent.left
+
+    CheckBox
+      id: lockPreyCheck
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.left: parent.left
+      anchors.right: parent.right
+      size: 160 16
+      font: verdana-11px-monochrome
+      text: Lock Prey
+      margin-left: 4
+      color: #dfe9f1
+      text-offset: 20 0
+
+  CardLabel
+    id: lockPreyPrice
+    anchors.top: prev.top
+    anchors.left: prev.right
+    margin-left: 4
+    anchors.bottom: prev.bottom
+    anchors.right: parent.right
+
+CreatureAndBonus < Panel
+  size: 204 156
+
+  UICreature
+    id: creature
+    phantom: true
+    anchors.top: parent.top
+    anchors.left: parent.left
+    size: 128 128
+    image-source: /images/ui/1pixel_down_frame
+    image-border: 5
+    background-color: #0c141b
+    padding: 8
+    image-smooth: false
+
+  PreyCardPanel
+    id: bonus
+    anchors.top: parent.top
+    anchors.left: prev.right
+    margin-left: 8
+    anchors.bottom: prev.bottom
+    anchors.right: parent.right
+    padding-top: 8
+
+    UIWidget
+      id: icon
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      image-source: /images/game/prey/prey_bignobonus
+      margin-top: 2
+      image-smooth: false
+
+    HorizontalSeparator
+      anchors.top: prev.bottom
+      margin-top: 4
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 8
+      margin-right: 8
+
+    Panel
+      id: grade
+      anchors.top: prev.bottom
+      margin-top: 5
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      padding-left: 3
+      padding-top: 2
+      layout:
+        type: grid
+        cell-size: 9 10
+        cell-spacing: 3
+        num-columns: 5
+
+  ProgressBar
+    id: timeLeft
+    anchors.top: prev.bottom
+    margin-top: 8
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 18
+    background-color: #c98f1e
+    color: #f4efe2
+
+BonusReroll < PreyActionPanel
+  size: 60 98
+
+  UIButton
+    id: selectPrey
+    anchors.top: parent.top
+    margin-top: 4
+    anchors.horizontalCenter: parent.horizontalCenter
+    image-source: /images/game/prey/prey_bonus_reroll
+    size: 40 55
+    image-clip: 1 0 35 52
+    image-smooth: false
+    @onHoverChange: modules.game_prey.onHover(self)
+
+    $pressed:
+      image-clip: 0 52 37 54
+
+  CardLabel
+    id: price
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 24
+    margin-top: 4
+
+InactivePreyPanel < Panel
+  size: 204 326
+
+  ChoosePrey
+    id: choose
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+  SelectPreyCreature
+    id: select
+    anchors.bottom: parent.bottom
+    anchors.right: prev.left
+    margin-right: 4
+
+  RerollButton
+    id: reroll
+    anchors.bottom: parent.bottom
+    anchors.right: prev.left
+    margin-right: 4
+
+  PreyCardPanel
+    id: preview
+    anchors.left: parent.left
+    anchors.right: choose.left
+    anchors.bottom: parent.bottom
+    margin-right: 8
+    height: 98
+    padding: 8
+    visible: false
+
+    Label
+      id: placeholder
+      anchors.centerIn: parent
+      font: verdana-11px-monochrome
+      text-align: center
+      !text: tr('No creature selected')
+      color: #9eb5c8
+
+    UICreature
+      id: creature
+      anchors.centerIn: parent
+      size: 64 64
+      phantom: true
+      visible: false
+      image-smooth: false
+
+  PreyCardPanel
+    id: list
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 8
+    size: 204 204
+    padding-left: 8
+    padding-top: 8
+    layout:
+      type: grid
+      cell-size: 60 60
+      cell-spacing: 4
+      num-columns: 3
+
+  PreyCardPanel
+    id: fullList
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: parent.top
+    anchors.bottom: preview.top
+    margin-top: 8
+    margin-bottom: 10
+    padding: 8
+    visible: false
+
+    TextEdit
+      id: searchEdit
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 24
+      image-source: /images/ui/1pixel_down_frame
+      image-border: 5
+      background-color: #0b1117
+      font: verdana-11px-monochrome
+      color: #dfe9f1
+      padding-left: 6
+      padding-right: 18
+      placeholder: Type to search
+      placeholder-color: #6b7d8d
+      @onTextChange: modules.game_prey.onRaceSearchTextChanged(self)
+
+    UIWidget
+      id: searchClearButton
+      anchors.top: searchEdit.top
+      anchors.right: searchEdit.right
+      margin-top: 4
+      margin-right: 4
+      size: 16 16
+      image-source: /images/ui/button-clear-18x18-up
+      image-smooth: false
+      visible: false
+      @onClick: modules.game_prey.onRaceSearchClearClicked(self)
+
+      $pressed:
+        image-source: /images/ui/button-clear-18x18-down
+
+    UIScrollArea
+      id: entries
+      anchors.top: searchEdit.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 8
+      margin-bottom: 2
+      padding-left: 2
+      padding-right: 14
+      padding-bottom: 2
+      vertical-scrollbar: entriesScroll
+      layout:
+        type: verticalBox
+
+    VerticalScrollBar
+      id: entriesScroll
+      anchors.top: entries.top
+      anchors.bottom: entries.bottom
+      anchors.right: parent.right
+      margin-right: 2
+      step: 20
+      pixel-scroll: true
+
+ChoosePrey < PreyActionPanel
+  size: 60 98
+  padding: 8
+
+  UIButton
+    id: choosePreyButton
+    anchors.fill: parent
+    margin-bottom: 20
+    margin-top: 20
+    margin-left: 3
+    margin-right: 3
+    image-source: /images/game/prey/prey_choose
+    image-clip: 1 0 44 35
+    image-smooth: false
+    @onHoverChange: modules.game_prey.onHover(self)
+
+    $pressed:
+      image-clip: 0 35 45 37
+
+SelectPreyCreature < PreyActionPanel
+  size: 72 98
+
+  UIButton
+    id: pickSpecificPrey
+    anchors.top: parent.top
+    margin-top: 1
+    anchors.horizontalCenter: parent.horizontalCenter
+    size: 66 66
+    image-source: /images/game/prey/prey_select_blocked
+    image-smooth: false
+    @onHoverChange: modules.game_prey.onHover(self)
+
+  CardLabel
+    id: price
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: prev.bottom
+    margin-top: 2
+
+RerollButton < PreyActionPanel
+  size: 72 98
+
+  PreyInsetPanel
+    id: button
+    size: 66 66
+    anchors.top: parent.top
+    margin-top: 1
+    anchors.horizontalCenter: parent.horizontalCenter
+
+    ProgressBar
+      id: time
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 15
+      text-align: center
+      background-color: #c98f1e
+      color: #f4efe2
+
+    UIButton
+      id: rerollButton
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: prev.top
+      image-source: /images/game/prey/prey_reroll
+      image-clip: 1 0 58 45
+      image-smooth: false
+      @onHoverChange: modules.game_prey.onHover(self)
+
+      $pressed:
+        image-clip: 0 46 60 47
+
+  GoldLabel
+    id: price
+    anchors.top: prev.bottom
+    margin-top: 2
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+CardLabel < PreyMetricPanel
+
+  UIWidget
+    id: cards
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: /images/game/prey/prey_wildcard
+    tooltip: Prey Wildcards
+    image-smooth: false
+
+  UIWidget
+    id: text
+    anchors.right: prev.left
+    margin-right: 5
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    text-align: right
+    font: verdana-11px-monochrome
+    color: #eff6fb
+
+GoldLabel < PreyMetricPanel
+
+  UIWidget
+    id: gold
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: /images/game/prey/prey_gold
+    tooltip: Gold Coins
+    image-smooth: false
+
+  UIWidget
+    id: text
+    anchors.right: prev.left
+    margin-right: 5
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    text-align: right
+    font: verdana-11px-monochrome
+    color: #eff6fb
+
+PreyCreatureBox < UICheckBox
+  border-width: 1
+  border-color: #2e4255
+  background-color: #101821
+  image-source: /images/ui/backdrop-dark-grey
+  image-border: 5
+  padding: 4
+  @onClick: modules.game_prey.onItemBoxChecked(self)
+
+  UICreature
+    id: creature
+    phantom: true
+    anchors.fill: parent
+    image-color: #ffffffff
+    margin-top: 3
+
+  $checked on:
+    border-color: #8dc5f5
+    background-color: #183249
+
+  $!checked:
+    border-color: #2e4255
+
+  $!on:
+    image-color: #ffffff88
+    color: #aaaaaa88
+
+PreyCreatureListItem < UICheckBox
+  height: 24
+  margin-bottom: 2
+  padding: 4
+  focusable: false
+  text-align: left
+  font: verdana-11px-monochrome
+  color: #c7d4df
+  border-width: 1
+  border-color: #20303f
+  background-color: #0f1720
+  text-offset: 6 0
+  size-policy-horizontal: expanding
+  @onClick: modules.game_prey.onPreyRaceListItemClicked(self)
+  @onHoverChange: modules.game_prey.onPreyRaceListItemHoverChange(self)
+
+  $checked on:
+    background-color: #214766ff
+    border-color: #7dbdf2ff
+    color: #ffffff
+
+  $!checked:
+    border-color: #20303f
+
+SlotPanel < PreyCardPanel
+  size: 228 388
+  padding-top: 10
+  padding-bottom: 10
+  padding-left: 12
+  padding-right: 12
+
+  PreyInsetPanel
+    id: header
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 28
+    background-color: #1a2c3c
+    padding: 0
+
+  Label
+    id: title
+    anchors.verticalCenter: header.verticalCenter
+    anchors.left: header.left
+    anchors.right: header.right
+    text-align: center
+    font: verdana-11px-monochrome
+    color: #eef5fb
+
+  InactivePreyPanel
+    id: inactive
+    anchors.top: header.bottom
+    margin-top: 10
+    anchors.horizontalCenter: parent.horizontalCenter
+
+  ActivePreyPanel
+    id: active
+    anchors.top: header.bottom
+    margin-top: 10
+    anchors.horizontalCenter: parent.horizontalCenter
+    visible: false
+
+  LockedPreyPanel
+    id: locked
+    anchors.top: header.bottom
+    margin-top: 10
+    anchors.horizontalCenter: parent.horizontalCenter
+    visible: false
+
+MainWindow
+  id: preyWindow
+  !text: tr('Preys')
+  size: 752 568
+  @onEscape: modules.game_prey.hide()
+  padding: 18
+  @onHoverChange: modules.game_prey.onHover(self)
+
+  SlotPanel
+    id: slot1
+    anchors.left: parent.left
+    anchors.top: parent.top
+    margin-top: 8
+
+  SlotPanel
+    id: slot2
+    anchors.verticalCenter: prev.verticalCenter
+    anchors.left: prev.right
+    margin-left: 12
+
+  SlotPanel
+    id: slot3
+    anchors.verticalCenter: prev.verticalCenter
+    anchors.left: prev.right
+    margin-left: 12
+
+  FlatLabel
+    id: description
+    anchors.left: slot1.left
+    anchors.top: slot1.bottom
+    anchors.right: slot3.right
+    anchors.bottom: bottomSep.top
+    margin-bottom: 10
+    margin-top: 12
+    image-source: /images/ui/1pixel_down_frame
+    image-border: 5
+    background-color: #0d141c
+    padding: 10
+    color: #c9d6e2
+    font: verdana-11px-rounded
+    text-wrap: true
+
+  HorizontalSeparator
+    id: bottomSep
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-bottom: 10
+
+  Button
+    id: closeButton
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    size: 58 21
+    text: Close
+    font: cipsoftFont
+    @onClick: modules.game_prey.hide()
+
+  GoldLabel
+    id: gold
+    anchors.left: bottomSep.left
+    anchors.verticalCenter: closeButton.verticalCenter
+    size: 116 24
+
+  CardLabel
+    id: wildCards
+    anchors.left: prev.right
+    margin-left: 10
+    anchors.verticalCenter: closeButton.verticalCenter
+    size: 66 24
+
+  UIButton
+    id: openStore
+    anchors.left: prev.right
+    margin-left: 10
+    size: 30 24
+    anchors.verticalCenter: closeButton.verticalCenter
+    tooltip: Go to the Store to get more Prey Wildcards!
+    image-source: /images/game/prey/prey_smallstore
+    image-clip: 0 0 26 20
+    image-smooth: false
+    background-color: #17354e
+    @onClick: modules.game_mainpanel.toggleStore()
+
+    $pressed:
+      image-clip: 0 0 26 20
+      image-source: /images/game/prey/prey_smallstore_clicked
+      image-clip: -1 -1 27 21
+
+PreyCreature < Panel
+  height: 24
+  margin-top: 4
+
+  UICreature
+    id: creature
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    size: 20 20
+    image-smooth: false
+
+  UIWidget
+    id: noCreature
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    size: 20 20
+    image-source: /images/game/prey/prey_inactive
+
+  UIWidget
+    id: preyType
+    anchors.left: prev.right
+    margin-left: 5
+    anchors.verticalCenter: prev.verticalCenter
+    size: 15 15
+    image-smooth: false
+
+  UIWidget
+    id: creatureName
+    anchors.left: prev.right
+    margin-left: 5
+    anchors.top: parent.top
+    anchors.bottom: prev.bottom
+    margin-bottom: 7
+    anchors.right: parent.right
+    text: Inactive
+    font: verdana-11px-monochrome
+    color: #d8e3ec
+    text-align: left
+
+  ProgressBar
+    id: time
+    anchors.left: prev.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-bottom: 2
+    height: 5
+    background-color: #c98f1e
+    phantom: false
+
+PreyTracker < MiniWindow
+  id: preyTracker
+  !text: tr('Prey')
+  height: 110
+  @onOpen: onMiniWindowOpen()
+  @onClose: onMiniWindowClose()
+  &save: true
+
+  UIWidget
+    id: miniwindowIcon
+    anchors.top: miniwindowHeader.top
+    anchors.left: miniwindowHeader.left
+    margin-top: 2
+    margin-left: 4
+    size: 12 12
+    image-smooth: false
+
+  Label
+    id: miniwindowTitle
+    anchors.top: miniwindowHeader.top
+    anchors.left: miniwindowHeader.left
+    anchors.right: miniwindowHeader.right
+    margin-top: 2
+    margin-left: 20
+    margin-right: 50
+    font: verdana-11px-monochrome
+    height: 13
+    color: #9d9d9dff
+
+  MiniWindowContents
+    id: contentsPanel
+    anchors.top: miniwindowTopBar.bottom
+    anchors.left: parent.left
+    anchors.right: miniwindowScrollBar.left
+    anchors.bottom: parent.bottom
+    margin-left: 3
+    margin-bottom: 3
+    margin-top: -2
+    margin-right: 1
+    vertical-scrollbar: miniwindowScrollBar
+    padding-left: 5
+    padding-right: 5
+    padding-top: 5
+    layout: verticalBox
+
+    Label
+      !text: tr('Prey Creatures')
+      font: verdana-11px-rounded
+
+    HorizontalSeparator
+      margin-top: 1
+
+    PreyCreature
+      id: slot1
+      margin-top: 5
+
+    PreyCreature
+      id: slot2
+
+    PreyCreature
+      id: slot3

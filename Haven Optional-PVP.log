@@ -1,0 +1,1662 @@
+== application started at Apr 18 2026 06:17:55
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+[TaskSystem] Loading task button icon: /modules/game_tasks/images/taskIcon_small.png
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 07:07:23
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+[TaskSystem] Loading task button icon: /modules/game_tasks/images/taskIcon_small.png
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0.025 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 07:10:40
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+[TaskSystem] Loading task button icon: /modules/game_tasks/images/taskIcon_small.png
+ERROR: Spell icon 'animatedead' not found.
+ERROR: Unable to load texture '/images/game/spells/defaultspells': unable to open file '/images/game/spells/defaultspells.png': not found
+ERROR: Lua exception: /gamelib/spells.lua:3428: attempt to perform arithmetic on local 'id' (a nil value)
+stack traceback:
+	[C]: in function '__sub'
+	/gamelib/spells.lua:3428: in function 'getImageClip'
+	/game_spelllist/spelllist.lua:228: in function 'initializeSpelllist'
+	/game_spelllist/spelllist.lua:173: in function 'init'
+	/game_spelllist/spelllist.otmod:8:[@onLoad]:1: in main chunk
+	[C]: in function 'ensureModuleLoaded'
+	/init.lua:93: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_spelllist': LUA ERROR:
+/gamelib/spells.lua:3428: attempt to perform arithmetic on local 'id' (a nil value)
+stack traceback:
+	[C]: in function '__sub'
+	/gamelib/spells.lua:3428: in function 'getImageClip'
+	/game_spelllist/spelllist.lua:228: in function 'initializeSpelllist'
+	/game_spelllist/spelllist.lua:173: in function 'init'
+	/game_spelllist/spelllist.otmod:8:[@onLoad]:1: in main chunk
+	[C]: in function 'ensureModuleLoaded'
+	/init.lua:93: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load texture '/images/game/spells/monk': unable to open file '/images/game/spells/monk.png': not found
+ERROR: Unable to load texture '': unable to open file '/game_cooldown/.png': not found
+ERROR: Unable to load texture '/images/game/spells/defaultspells': unable to open file '/images/game/spells/defaultspells.png': not found
+ERROR: Unable to load texture '': unable to open file '/game_cooldown/.png': not found
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+ERROR: Lua exception: /game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarLayout.lua:53: in function 'onCreateActionBars'
+	/game_actionbar/game_actionbar.lua:301: in function '__onGameStart'
+	/modulelib/controller.lua:10: in function </modulelib/controller.lua:9>
+ERROR: lua function callback failed: LUA ERROR:
+/game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarLayout.lua:53: in function 'onCreateActionBars'
+	/game_actionbar/game_actionbar.lua:301: in function '__onGameStart'
+	/modulelib/controller.lua:10: in function </modulelib/controller.lua:9>
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: Lua exception: /game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarOptions.lua:61: in function 'configureActionBar'
+	/client_options/data_options.lua:737: in function 'action'
+	/client_options/options.lua:417: in function 'setOption'
+	/client_options/options.otui:61: [@onCheckChange]:2: in function </client_options/options.otui:61: [@onCheckChange]:1>
+	[C]: in function 'setChecked'
+	/corelib/ui/uicheckbox.lua:12: in function </corelib/ui/uicheckbox.lua:11>
+ERROR: protected lua call failed: LUA ERROR:
+/game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarOptions.lua:61: in function 'configureActionBar'
+	/client_options/data_options.lua:737: in function 'action'
+	/client_options/options.lua:417: in function 'setOption'
+	/client_options/options.otui:61: [@onCheckChange]:2: in function </client_options/options.otui:61: [@onCheckChange]:1>
+	[C]: in function 'setChecked'
+	/corelib/ui/uicheckbox.lua:12: in function </corelib/ui/uicheckbox.lua:11>
+ERROR: Lua exception: /game_spelllist/spelllist.lua:279: attempt to index local 'tmpLabel' (a nil value)
+stack traceback:
+	[C]: in function '__index'
+	/game_spelllist/spelllist.lua:279: in function 'updateSpelllist'
+	/game_spelllist/spelllist.lua:451: in function 'resetWindow'
+	/game_spelllist/spelllist.lua:98: in function </game_spelllist/spelllist.lua:97>
+ERROR: protected lua call failed: LUA ERROR:
+/game_spelllist/spelllist.lua:279: attempt to index local 'tmpLabel' (a nil value)
+stack traceback:
+	[C]: in function '__index'
+	/game_spelllist/spelllist.lua:279: in function 'updateSpelllist'
+	/game_spelllist/spelllist.lua:451: in function 'resetWindow'
+	/game_spelllist/spelllist.lua:98: in function </game_spelllist/spelllist.lua:97>
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+ERROR: Lua exception: /game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/game_actionbar.lua:316: in function '__onGameStart'
+	/modulelib/controller.lua:10: in function </modulelib/controller.lua:9>
+ERROR: lua function callback failed: LUA ERROR:
+/game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/game_actionbar.lua:316: in function '__onGameStart'
+	/modulelib/controller.lua:10: in function </modulelib/controller.lua:9>
+WARNING: Keybind for [Windows: Show/hide Bosstiary Tracker] is already in use
+WARNING: Keybind for [Windows: Show/hide Bestiary Tracker] is already in use
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: Lua exception: /game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarOptions.lua:61: in function 'configureActionBar'
+	/client_options/data_options.lua:737: in function 'action'
+	/client_options/options.lua:417: in function 'setOption'
+	/client_options/options.otui:61: [@onCheckChange]:2: in function </client_options/options.otui:61: [@onCheckChange]:1>
+	[C]: in function 'setChecked'
+	/corelib/ui/uicheckbox.lua:12: in function </corelib/ui/uicheckbox.lua:11>
+ERROR: protected lua call failed: LUA ERROR:
+/game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarOptions.lua:61: in function 'configureActionBar'
+	/client_options/data_options.lua:737: in function 'action'
+	/client_options/options.lua:417: in function 'setOption'
+	/client_options/options.otui:61: [@onCheckChange]:2: in function </client_options/options.otui:61: [@onCheckChange]:1>
+	[C]: in function 'setChecked'
+	/corelib/ui/uicheckbox.lua:12: in function </corelib/ui/uicheckbox.lua:11>
+ERROR: Lua exception: /game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarOptions.lua:61: in function 'configureActionBar'
+	/client_options/data_options.lua:737: in function 'action'
+	/client_options/options.lua:417: in function 'setOption'
+	/client_options/options.otui:61: [@onCheckChange]:2: in function </client_options/options.otui:61: [@onCheckChange]:1>
+	[C]: in function 'setChecked'
+	/corelib/ui/uicheckbox.lua:12: in function </corelib/ui/uicheckbox.lua:11>
+ERROR: protected lua call failed: LUA ERROR:
+/game_actionbar/logics/ActionButtonLogic.lua:716: attempt to call field 'getRuneSpellByItem' (a nil value)
+stack traceback:
+	[C]: in function 'getRuneSpellByItem'
+	/game_actionbar/logics/ActionButtonLogic.lua:716: in function 'updateButton'
+	/game_actionbar/game_actionbar.lua:135: in function 'setupActionBar'
+	/game_actionbar/logics/ActionBarOptions.lua:61: in function 'configureActionBar'
+	/client_options/data_options.lua:737: in function 'action'
+	/client_options/options.lua:417: in function 'setOption'
+	/client_options/options.otui:61: [@onCheckChange]:2: in function </client_options/options.otui:61: [@onCheckChange]:1>
+	[C]: in function 'setChecked'
+	/corelib/ui/uicheckbox.lua:12: in function </corelib/ui/uicheckbox.lua:11>
+ERROR: Lua exception: /gamelib/spells.lua:3428: attempt to perform arithmetic on local 'id' (a nil value)
+stack traceback:
+	[C]: in function '__sub'
+	/gamelib/spells.lua:3428: in function 'getImageClip'
+	/game_actionbar/logics/ActionAssignmentWindows.lua:54: in function 'assignSpell'
+	/game_actionbar/logics/ActionButtonLogic.lua:609: in function 'optionCallback'
+	/corelib/ui/uipopupmenu.lua:69: in function </corelib/ui/uipopupmenu.lua:67>
+ERROR: protected lua call failed: LUA ERROR:
+/gamelib/spells.lua:3428: attempt to perform arithmetic on local 'id' (a nil value)
+stack traceback:
+	[C]: in function '__sub'
+	/gamelib/spells.lua:3428: in function 'getImageClip'
+	/game_actionbar/logics/ActionAssignmentWindows.lua:54: in function 'assignSpell'
+	/game_actionbar/logics/ActionButtonLogic.lua:609: in function 'optionCallback'
+	/corelib/ui/uipopupmenu.lua:69: in function </corelib/ui/uipopupmenu.lua:67>
+ERROR: Lua exception: /game_spelllist/spelllist.lua:279: attempt to index local 'tmpLabel' (a nil value)
+stack traceback:
+	[C]: in function '__index'
+	/game_spelllist/spelllist.lua:279: in function 'updateSpelllist'
+	/game_spelllist/spelllist.lua:451: in function 'resetWindow'
+	/game_spelllist/spelllist.lua:98: in function </game_spelllist/spelllist.lua:97>
+	[C]: in function 'cancelLogin'
+	/game_interface/gameinterface.lua:359: in function 'forceExit'
+	/game_interface/gameinterface.lua:371: in function 'func'
+	/corelib/ui/uiwidget.lua:348: in function </corelib/ui/uiwidget.lua:344>
+ERROR: protected lua call failed: LUA ERROR:
+/game_spelllist/spelllist.lua:279: attempt to index local 'tmpLabel' (a nil value)
+stack traceback:
+	[C]: in function '__index'
+	/game_spelllist/spelllist.lua:279: in function 'updateSpelllist'
+	/game_spelllist/spelllist.lua:451: in function 'resetWindow'
+	/game_spelllist/spelllist.lua:98: in function </game_spelllist/spelllist.lua:97>
+	[C]: in function 'cancelLogin'
+	/game_interface/gameinterface.lua:359: in function 'forceExit'
+	/game_interface/gameinterface.lua:371: in function 'func'
+	/corelib/ui/uiwidget.lua:348: in function </corelib/ui/uiwidget.lua:344>
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+Exiting application..
+WARNING: [game_helper] helperCycleEvent: checkHealthHealing failed: /game_helper/helper.lua:1819: attempt to index a nil value
+== application started at Apr 18 2026 07:24:19
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+[TaskSystem] Loading task button icon: /modules/game_tasks/images/taskIcon_small.png
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 07:58:51
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+[TaskSystem] Loading task button icon: /modules/game_tasks/images/taskIcon_small.png
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 08:19:10
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+[TaskSystem] Loading task button icon: /modules/game_tasks/images/taskIcon_small.png
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 08:23:03
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+[TaskSystem] Loading task button icon: /modules/game_tasks/images/taskIcon_small.png
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 09:39:53
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: not found
+ERROR: not found
+Exiting application..
+== application started at Apr 18 2026 09:43:26
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 09:47:27
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 09:52:16
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 09:56:47
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+== application started at Apr 18 2026 09:56:54
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: Lua exception: /game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+stack traceback:
+	[C]: in function 'getWeaponType'
+	/game_proficiency/proficiency_data.lua:261: in function 'getWeaponProfessionType'
+	/game_proficiency/proficiency_data.lua:234: in function 'getCurrentLevelByExp'
+	/game_proficiency/proficiency.lua:971: in function 'refreshItemList'
+	/game_proficiency/proficiency.lua:647: in function 'createWindow'
+	/game_proficiency/proficiency.lua:368: in function 'show'
+	/game_proficiency/proficiency.lua:576: in function 'requestOpenWindow'
+	/game_proficiency/proficiency.lua:539: in function 'toggle'
+	/game_proficiency/proficiency.lua:104: in function 'callback'
+	/game_mainpanel/mainpanel.lua:158: in function </game_mainpanel/mainpanel.lua:156>
+ERROR: protected lua call failed: LUA ERROR:
+/game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+stack traceback:
+	[C]: in function 'getWeaponType'
+	/game_proficiency/proficiency_data.lua:261: in function 'getWeaponProfessionType'
+	/game_proficiency/proficiency_data.lua:234: in function 'getCurrentLevelByExp'
+	/game_proficiency/proficiency.lua:971: in function 'refreshItemList'
+	/game_proficiency/proficiency.lua:647: in function 'createWindow'
+	/game_proficiency/proficiency.lua:368: in function 'show'
+	/game_proficiency/proficiency.lua:576: in function 'requestOpenWindow'
+	/game_proficiency/proficiency.lua:539: in function 'toggle'
+	/game_proficiency/proficiency.lua:104: in function 'callback'
+	/game_mainpanel/mainpanel.lua:158: in function </game_mainpanel/mainpanel.lua:156>
+ERROR: Lua exception: /game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+stack traceback:
+	[C]: in function 'getWeaponType'
+	/game_proficiency/proficiency_data.lua:261: in function 'getWeaponProfessionType'
+	/game_proficiency/proficiency_data.lua:234: in function 'getCurrentLevelByExp'
+	/game_proficiency/proficiency.lua:971: in function 'refreshItemList'
+	/game_proficiency/proficiency.lua:401: in function 'show'
+	/game_proficiency/proficiency.lua:576: in function 'requestOpenWindow'
+	/game_proficiency/proficiency.lua:539: in function 'toggle'
+	/game_proficiency/proficiency.lua:104: in function 'callback'
+	/game_mainpanel/mainpanel.lua:158: in function </game_mainpanel/mainpanel.lua:156>
+ERROR: protected lua call failed: LUA ERROR:
+/game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+stack traceback:
+	[C]: in function 'getWeaponType'
+	/game_proficiency/proficiency_data.lua:261: in function 'getWeaponProfessionType'
+	/game_proficiency/proficiency_data.lua:234: in function 'getCurrentLevelByExp'
+	/game_proficiency/proficiency.lua:971: in function 'refreshItemList'
+	/game_proficiency/proficiency.lua:401: in function 'show'
+	/game_proficiency/proficiency.lua:576: in function 'requestOpenWindow'
+	/game_proficiency/proficiency.lua:539: in function 'toggle'
+	/game_proficiency/proficiency.lua:104: in function 'callback'
+	/game_mainpanel/mainpanel.lua:158: in function </game_mainpanel/mainpanel.lua:156>
+ERROR: /game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+ERROR: /game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+ERROR: /game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+ERROR: /game_proficiency/proficiency_data.lua:261: attempt to call method 'getWeaponType' (a nil value)
+Exiting application..
+Exiting application..
+== application started at Apr 18 2026 09:59:20
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 10:00:53
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 10:02:56
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 10:03:34
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+== application started at Apr 18 2026 10:03:34
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 10:05:12
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 11:19:34
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+Exiting application..
+== application started at Apr 18 2026 11:21:23
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+Exiting application..
+== application started at Apr 18 2026 11:24:01
+== operating system: Windows
+Haven Optional-PVP 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+Exiting application..
+== application started at Apr 18 2026 13:01:17
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 18 2026 20:42:55
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+Exiting application..
+== application started at Apr 18 2026 20:50:50
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+Exiting application..
+== application started at Apr 19 2026 14:04:09
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: not found
+ERROR: not found
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: not found
+ERROR: not found
+WheelOfDestiny: Clicked index: 16
+WheelOfDestiny: Clicked index: 10
+WheelOfDestiny: Clicked index: 17
+WheelOfDestiny: Clicked index: 11
+WheelOfDestiny: Clicked index: 18
+WheelOfDestiny: Clicked index: 4
+WARNING: [Wheel C++ Parse] Restaram 178 bytes após parseOpenWheelWindow (descartados).
+WARNING: [Wheel C++ Parse] Bytes extras (hex): 8a 7e c0 7d 07 03 61 00 00 00 00 00 9d c8 01 50 01 0e 00 42 72 61 69 6e 20 50 61 72 61 73 69 74 65 64 02 52 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff d7 c8 00 00 00 00 00 01 00 ff 00 01 00 00 00 83 8a 7e c0 7d 07 03 0b 00 00 6b 8a 7e c0 7d 07 03 61 00 00 00 00 00 9d c8 01 50 01 0e 00 42 72 61 69 6e 20 50 61 72 61 73 69 74 65 64 02 52 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff d7 c8 00 00 00 00 00 01 00 ff 00 01 00 00 00 83 8b 7e c1 7d 07 03 0d 00 00 83 8a 7e c0 7d 07 03 0b 00 00 83 8a 7e c0 7d 07 06 03 0c 08 00 
+WheelOfDestiny: Clicked index: 5
+WheelOfDestiny: Clicked index: 12
+WARNING: [Wheel C++ Parse] Restaram 9 bytes após parseOpenWheelWindow (descartados).
+WARNING: [Wheel C++ Parse] Bytes extras (hex): 8c 7e c8 7d 07 03 03 00 00 
+WheelOfDestiny: Clicked index: 6
+WheelOfDestiny: Clicked index: 22
+WheelOfDestiny: Clicked index: 23
+WheelOfDestiny: Clicked index: 28
+WheelOfDestiny: Clicked index: 29
+WheelOfDestiny: Clicked index: 34
+WheelOfDestiny: Clicked index: 24
+WheelOfDestiny: Clicked index: 30
+WheelOfDestiny: Clicked index: 35
+WheelOfDestiny: Clicked index: 36
+ERROR: not found
+ERROR: not found
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+ERROR: not found
+ERROR: not found
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: got a thing with invalid stackpos
+stack traceback:
+	[C]: in function 'move'
+	/game_interface/widgets/uigamemap.lua:73: in function </game_interface/widgets/uigamemap.lua:44>
+at:
+	[C++]: ?traceError@Logger@@QEAAXV?$basic_string_view@DU?$char_traits@D@std@@@std@@@Z
+Exiting application..
+== application started at Apr 19 2026 17:27:59
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+WARNING: Failed to send magic effect 248. No sprites declared.
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+ERROR: not found
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 19:38:06
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Unable to find module 'game_helper' required by 'client_mods'
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 19:39:47
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Unable to find module 'game_helper' required by 'client_mods'
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 19:43:52
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0.05 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 19:46:46
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+Helper loaded in 0 seconds.
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+== application started at Apr 20 2026 19:59:23
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Unable to find module 'game_helper' required by 'client_mods'
+Exiting application..
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:01:19
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:12:41
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:13:53
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+WARNING: [BOT] Slow macro (274ms):  - [string "/targetbot/target.lua"]:35
+ERROR: failed to save OTMM minimap: failed to create file '/minimap.otmm': not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+Exiting application..
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+ERROR: not found
+== application started at Apr 20 2026 20:15:04
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+== application started at Apr 20 2026 20:15:13
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+Exiting application..
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:18:24
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+Exiting application..
+== application started at Apr 20 2026 20:25:04
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+WARNING: [BOT] Slow macro (316ms):  - [string "/targetbot/target.lua"]:35
+ERROR: not found
+Exiting application..
+== application started at Apr 20 2026 20:26:38
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:32:25
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+ERROR: Unable to discover module from file '/client_mods/mods.otmod': OTML error in '/client_mods/mods.otmod' at line 12: indentation with tabs are not allowed
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+FATAL ERROR: Unable to load 'client_mods' module
+== application started at Apr 20 2026 20:32:57
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'autoLoadModules'
+	/init.lua:96: in function 'loadModules'
+	/init.lua:115: in main chunk
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:33:49
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:35:06
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'ensureModuleLoaded'
+	/init.lua:97: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'ensureModuleLoaded'
+	/init.lua:97: in function 'loadModules'
+	/init.lua:115: in main chunk
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:37:16
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+ERROR: Lua exception: /game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'ensureModuleLoaded'
+	/init.lua:97: in function 'loadModules'
+	/init.lua:115: in main chunk
+ERROR: Unable to load module 'game_proficiency': LUA ERROR:
+/game_proficiency/const.lua:297: table index is nil
+stack traceback:
+	[C]: in function '__newindex'
+	/game_proficiency/const.lua:297: in main chunk
+	[C]: in function 'ensureModuleLoaded'
+	/init.lua:97: in function 'loadModules'
+	/init.lua:115: in main chunk
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..
+== application started at Apr 20 2026 20:39:04
+== operating system: Windows
+Haven Optional-PVP BBTC 4.x rev 0.000 (desenv) built on Mar 17 2026 for arch x64
+ERROR: Unable to discover module from file '/client_gc/client_gc.otmod': OTML error in '/client_gc/client_gc.otmod:7': failed to cast node value '150' to type 'bool'
+WARNING: Failed to load '/sounds/1511/' (Sounds): unable to open file '/sounds/1511/catalog-sound.json': not found
+ERROR: Unable to find module 'game_tasks' required by 'game_interface'
+
+
+[32m[HouseDebug] House Debug Module Loaded! Type: HouseDebug.help()[0m
+
+[PvpQueue] ========== INIT STARTED ==========
+[PvpQueue] pvp_queue.otui carregado OK
+[PvpQueue] match_found.otui carregado OK
+[PvpQueue] Extended opcode 80 registrado OK
+[PvpQueue] ========== INIT COMPLETE ==========
+[PvpQueue] online() chamado, enviando handshake...
+[Minimap] Loaded automap from /data/minimap.otmm
+[PvpQueue] Enviando handshake agora...
+[PvpQueue] sendToServer: action=handshake opcode=80
+[PvpQueue] Handshake enviado!
+Exiting application..

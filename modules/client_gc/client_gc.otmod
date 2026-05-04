@@ -1,0 +1,10 @@
+Module
+  name: client_gc
+  description: Lua Garbage Collector manager - optimizes memory usage
+  author: Fortis
+  reloadable: false
+  sandboxed: true
+  autoload: 150
+  scripts: [ gc ]
+  @onLoad: init()
+  @onUnload: terminate()

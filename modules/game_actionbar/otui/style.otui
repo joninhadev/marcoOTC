@@ -1,0 +1,165 @@
+SpellPreview < UICheckBox
+  height: 34
+  text-wrap: true
+  focusable: true
+  text-offset: 38 2
+
+
+  $hover !disabled:
+    color: #ffffff
+
+  $!checked:
+    background-color: alpha
+
+  $checked:
+    background-color: #585858
+    color: #f4f4f4
+
+  $disabled:
+    image-color: #dfdfdf88
+    color: #dfdfdf88
+    opacity: 0.8
+
+  UIWidget
+    id: image
+    anchors.left: parent.left
+    anchors.top: parent.top
+    phantom: true
+    padding: 1
+    size: 32 32
+
+    Panel
+      id: gray
+      size: 32 32
+      anchors.left: parent.left
+      anchors.top: parent.top
+      margin-top: -1
+      margin-left: -1
+      image-source: /images/ui/ditherpattern
+      visible: false
+
+  UIWidget
+    id: imageGroup
+    size: 20 20
+    anchors.top: parent.top
+    anchors.right: parent.right
+    margin-top: 8
+    margin-right: 99
+    phantom: true
+    visible: false
+    image-source: /images/game/spells/spellgroup-icons-20x20
+    image-clip: 1 25 20 20
+
+  Label
+    id: levelLabel
+    anchors.top: parent.top
+    anchors.left: prev.right
+    margin-top: 12
+    margin-left: 6
+    !text: tr('Level: 0')
+
+    text-auto-resize: true
+    visible: false
+
+PassivePreview < UICheckBox
+  height: 34
+  focusable: true
+  text-offset: 38 8
+  change-cursor-image: false
+  margin-top: 2
+  margin-left: 3
+
+  $!checked:
+    background-color: alpha
+
+  $checked:
+    background-color: #ffffff22
+
+  $disabled:
+    image-color: #dfdfdf88
+    color: #dfdfdf88
+    opacity: 0.8
+
+  UIWidget
+    id: image
+    anchors.left: parent.left
+    anchors.top: parent.top
+    phantom: true
+    padding: 1
+    size: 34 34
+
+ActionBarHotkeyAssignWindow < MainWindow
+  id: actionBarHotkeyAssignWindow
+  !text: tr('Edit Hotkey')
+  size: 370 184
+  @onEscape: self:destroy()
+
+  Label
+    id: chatMode
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: parent.top
+    height: 30
+    color: #c0c0c0
+    text-align: center
+    text-auto-resize: false
+
+  Label
+    id: display
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: chatMode.bottom
+    height: 33
+    border-width: 1
+    border-color: black #747474 #747474 black
+    text-align: center
+    text-auto-resize: false
+
+  Label
+    id: desc
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: display.bottom
+    height: 30
+    margin-top: 5
+    text-auto-resize: false
+
+  Label
+    id: warning
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.top: desc.bottom
+    height: 30
+    color: #f75f5f
+    text-align: center
+    text-auto-resize: false
+
+  HorizontalSeparator
+    id: separator
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: next.top
+    margin-bottom: 10
+
+  Button
+    id: buttonOk
+    !text: tr('Ok')
+    width: 64
+    anchors.right: buttonClear.left
+    anchors.bottom: parent.bottom
+    margin-right: 5
+
+  Button
+    id: buttonClear
+    !text: tr('Clear')
+    width: 64
+    anchors.right: buttonCancel.left
+    anchors.bottom: parent.bottom
+    margin-right: 5
+
+  Button
+    id: buttonCancel
+    !text: tr('Cancel')
+    width: 64
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
